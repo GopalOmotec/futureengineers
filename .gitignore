@@ -1,0 +1,7 @@
+/models/.DS_STORE
+/venv
+pixy-settings.prm
+venv/
+.venv/
+__pycache__/
+*.pyc
